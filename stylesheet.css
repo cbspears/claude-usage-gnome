@@ -1,0 +1,87 @@
+.claude-panel-text {
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.claude-menu-header {
+    font-weight: bold;
+    font-size: 13px;
+    color: #d4a574;
+}
+
+.claude-section-title {
+    font-weight: bold;
+    font-size: 11px;
+    color: #aaaaaa;
+    letter-spacing: 1px;
+}
+
+.claude-bar-row {
+    font-family: monospace;
+    font-size: 12px;
+    spacing: 8px;
+}
+
+.claude-bar-label {
+    min-width: 60px;
+    color: #cccccc;
+    font-size: 11px;
+}
+
+.claude-bar-track {
+    min-width: 180px;
+    min-height: 12px;
+    border-radius: 3px;
+    background-color: #333333;
+}
+
+.claude-bar-fill {
+    min-height: 12px;
+    border-radius: 3px;
+}
+
+.claude-bar-fill-green {
+    background-color: #4caf50;
+}
+
+.claude-bar-fill-yellow {
+    background-color: #ff9800;
+}
+
+.claude-bar-fill-red {
+    background-color: #f44336;
+}
+
+.claude-pct-label {
+    min-width: 40px;
+    text-align: right;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.claude-pct-green {
+    color: #4caf50;
+}
+
+.claude-pct-yellow {
+    color: #ff9800;
+}
+
+.claude-pct-red {
+    color: #f44336;
+}
+
+.claude-detail-text {
+    font-size: 11px;
+    color: #999999;
+    padding-left: 8px;
+}
+
+.claude-dim-text {
+    font-size: 10px;
+    color: #666666;
+}
+
+.claude-refresh-btn {
+    font-size: 12px;
+}

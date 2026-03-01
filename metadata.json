@@ -1,0 +1,7 @@
+{
+    "name": "Claude Code Usage",
+    "description": "Shows Claude Code API usage (5h rolling window + 7-day) in the top bar with click-to-expand details",
+    "uuid": "claude-usage@cbspears",
+    "shell-version": ["46"],
+    "version": 1
+}
